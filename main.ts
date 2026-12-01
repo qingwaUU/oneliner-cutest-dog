@@ -29,3 +29,4 @@ try {
 } finally {
   closeSync(fd);
 }
+// Local check: node main.ts copies entry.png byte-identical to /output/entry.png.
